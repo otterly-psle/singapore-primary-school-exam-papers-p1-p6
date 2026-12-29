@@ -1,8 +1,14 @@
-# Singapore Primary School Exam Papers · P1–P6
+# Free Singapore Primary School Exam Papers (P1–P6) & AI PSLE Practice
 
-Browse **1,293 free PDF papers** for English, Maths, Science, Chinese and Higher Chinese. Choose a grade and subject below, or [find a school](#find-a-school). Each link in the table shows the number of papers available.
+Download **1,293 free PDF exam papers** across 26 schools in Singapore. Browse by [grade and subject](#browse-by-grade-and-subject) or [school name](#find-a-school).
 
-**Turn mistakes into practice.** After marking a paper, take a photo of a question your child missed and save it in the mistake book on [Otterly](https://otterlypsle.com/). Use the topics they find difficult to plan the next revision session.
+**[Try free AI PSLE practice with Otterly](https://otterlypsle.com/)** · Take a photo of a question your child missed, review the explanation and practise similar questions. AI features are currently free up to a daily limit.
+
+## Latest P6 exam papers in this collection (2026)
+
+Choose from **57 Primary 6 papers** for Singapore’s Primary School Leaving Examination (PSLE) revision.
+
+[English (13)](P6/English/2026) · [Maths (13)](P6/Maths/2026) · [Science (13)](P6/Science/2026) · [Chinese (12)](P6/Chinese/2026) · [Higher Chinese (6)](P6/Higher-Chinese/2026)
 
 ## Browse by grade and subject
 
@@ -51,12 +57,24 @@ Use Ctrl+F or ⌘F to search by school name. Each school page links directly to 
 | [Tao Nan School](schools/Tao-Nan-School.md) | P1, P2, P3, P4, P5, P6 | 81 |
 | [Temasek Primary School](schools/Temasek-Primary-School.md) | P1, P2 | 8 |
 
-## How to use the papers
+## Free AI PSLE practice for Singapore families
 
-1. Choose a paper and open the PDF. Use the download button if GitHub does not display a preview.
-2. Follow the time limit printed on the paper. Check the answer pages at the end when provided.
-3. Write down why each mistake happened. Try the same questions again two days later without looking at the solution.
+### What’s the best way to revise after a practice paper?
 
-**[Visit otterlypsle.com](https://otterlypsle.com/)** to create a printable practice paper for your child’s level and subject.
+Start with one mistake. If your child added the two parts of a ratio correctly but divided the total by the wrong number, ask them to draw a bar model and label each part. Then try a fresh question with different numbers to see whether the method sticks.
+
+1. **Save the question.** [Add a photo to Otterly’s mistake book](https://otterlypsle.com/features/snap-mistakes) and review the explanation together.
+2. **Practise the same skill.** Work through a similar question without looking at the answer. Try it again a few days later.
+3. **Check progress under timed conditions.** [Create a printable AI mock paper](https://otterlypsle.com/features/mock-papers) for your child’s grade and subject.
+
+### Is Otterly free for P1 to P6?
+
+Yes. Otterly offers free, ad-free practice for English, Maths and Chinese from P1 to P6, and Science from P3 to P6. AI features are currently free up to a daily limit. [Check current pricing and limits](https://otterlypsle.com/pricing).
+
+### Are these official past PSLE papers?
+
+This repository collects school-level revision papers. Otterly generates new practice questions for extra revision. Neither collection is an official archive of past PSLE papers.
+
+**[Start practising with Otterly](https://otterlypsle.com/)** · [Otterly 中文版](https://otterlypsle.com/zh)
 
 School names and assessment codes are browsing labels. The cover page gives the exact assessment title. This collection is independent and does not imply endorsement by any school.
